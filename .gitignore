@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+.venv1/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Datasets (CIFAR-10 is ~170 MB, re-downloads automatically)
+data/
+
+# Training artifacts (too large for git, regenerate from code)
+runs/
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
